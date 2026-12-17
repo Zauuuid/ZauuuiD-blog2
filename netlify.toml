@@ -9,8 +9,8 @@
   status = 301
   force = true
 
-# One-page site: any other path (LOGIN, old links, typos) goes home
+# One-page site: any other path (LOGIN, old links, typos) goes home. Full URL: Netlify ignores "/*" to "/" as a loop
 [[redirects]]
   from = "/*"
-  to = "/"
+  to = "https://info.zauuuid.com/"
   status = 301
