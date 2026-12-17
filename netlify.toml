@@ -2,7 +2,15 @@
   command = "npm run build"
   publish = "dist"
 
+# One address in search results
+[[redirects]]
+  from = "https://zauuuid.netlify.app/*"
+  to = "https://info.zauuuid.com/:splat"
+  status = 301
+  force = true
+
+# One-page site: any other path (LOGIN, old links, typos) goes home. Full URL: Netlify ignores "/*" to "/" as a loop
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "https://info.zauuuid.com/"
+  status = 301
