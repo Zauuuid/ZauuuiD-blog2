@@ -55,7 +55,7 @@ export default function HeroSection() {
 
           {/* Glitch/Typewriter Name */}
           <motion.div className="mb-4">
-            <h1 aria-label={siteConfig.name} className="text-3xl md:text-5xl font-extrabold text-white tracking-wider flex flex-wrap justify-center gap-1 drop-shadow-[0_0_10px_rgba(255,255,255,0.5)]">
+            <h1 className="text-3xl md:text-5xl font-extrabold text-white tracking-wider flex flex-wrap justify-center gap-1 drop-shadow-[0_0_10px_rgba(255,255,255,0.5)]">
               {nameLetters.map((letter, index) => (
                 <motion.span
                   key={index}
@@ -68,7 +68,6 @@ export default function HeroSection() {
                 </motion.span>
               ))}
             </h1>
-            <p className="mt-3 text-gray-300 text-base md:text-lg"><span lang="ar" dir="rtl">زايد باوزير</span> · Zayed Bawazir</p>
           </motion.div>
 
           {/* Edgy Badges */}
